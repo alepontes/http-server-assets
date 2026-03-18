@@ -1,0 +1,105 @@
+PROPRIETARY SOFTWARE LICENSE AGREEMENT
+HTTP Server Plugin for JetBrains IDEs
+
+Copyright (c) 2026 Alexandre Pontes. All rights reserved.
+
+IMPORTANT: READ THIS LICENSE AGREEMENT CAREFULLY BEFORE INSTALLING OR USING
+THIS SOFTWARE. BY INSTALLING, COPYING, OR OTHERWISE USING THIS SOFTWARE, YOU
+AGREE TO BE BOUND BY THE TERMS OF THIS AGREEMENT. IF YOU DO NOT AGREE TO THE
+TERMS OF THIS AGREEMENT, DO NOT INSTALL OR USE THIS SOFTWARE.
+
+1. DEFINITIONS
+
+"Software" means the HTTP Server plugin for JetBrains IDEs, including all
+associated files, documentation, and updates provided by the Licensor.
+
+"Licensor" means Alexandre Pontes, the copyright holder and developer of the Software.
+
+"Licensee" means the individual or legal entity authorized to use the Software
+through a valid license granted via the JetBrains Marketplace or directly by the Licensor.
+
+"JetBrains Marketplace" means the official plugin distribution and licensing
+platform operated by JetBrains s.r.o.
+
+2. GRANT OF LICENSE
+
+Subject to the terms and conditions of this Agreement, the Licensor grants the
+Licensee a limited, non-exclusive, non-transferable, non-sublicensable license to:
+
+  a) Install and use the Software as a plugin within JetBrains IDEs;
+  b) Use the Software on a per-user basis, in accordance with the number of
+     licenses purchased or assigned via JetBrains Marketplace;
+  c) Use the Software solely for internal development or business purposes.
+
+3. LICENSING AND DISTRIBUTION
+
+  a) The Software may be distributed and licensed through the JetBrains Marketplace.
+  b) In such cases, licensing, billing, subscription management, and refunds may be
+     handled by JetBrains in accordance with their applicable terms.
+  c) This Agreement supplements, and does not replace, the JetBrains Marketplace
+     Terms of Service. In the event of conflict, JetBrains Marketplace terms shall prevail.
+
+4. RESTRICTIONS
+
+The Licensee shall NOT:
+
+  a) Copy, reproduce, distribute, or make the Software available to third parties
+     except as expressly permitted by this Agreement or JetBrains Marketplace terms;
+  b) Sell, resell, sublicense, rent, lease, or transfer access to the Software;
+  c) Modify or create derivative works based on the Software, except where such
+     restriction is prohibited by applicable law;
+  d) Remove or alter proprietary notices;
+  e) Use the Software for unlawful, harmful, or abusive purposes, including but not
+     limited to activities involving unauthorized network access, malware distribution,
+     or simulation of malicious systems;
+  f) Circumvent or attempt to bypass licensing or usage controls.
+
+5. INTELLECTUAL PROPERTY
+
+The Software is protected by copyright and other applicable laws. The Licensor
+retains all rights, title, and interest in and to the Software. No ownership is
+transferred to the Licensee.
+
+6. UPDATES AND SUPPORT
+
+  a) Updates may include bug fixes, improvements, and compatibility updates with
+     supported JetBrains IDE versions.
+  b) Access to updates and support may be limited based on the active license period.
+  c) The Licensor is not obligated to provide support beyond what is specified at
+     the time of purchase or subscription.
+
+7. TERM AND TERMINATION
+
+  a) This Agreement remains effective while the Licensee holds a valid license.
+  b) The Licensor may terminate this Agreement if the Licensee breaches its terms.
+  c) Upon termination, the Licensee must cease use of the Software.
+
+8. DISCLAIMER OF WARRANTIES
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+9. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE LICENSOR SHALL NOT BE LIABLE FOR
+ANY INDIRECT OR CONSEQUENTIAL DAMAGES.
+
+THE TOTAL LIABILITY SHALL NOT EXCEED THE AMOUNT PAID FOR THE SOFTWARE IN THE
+TWELVE (12) MONTHS PRECEDING THE CLAIM.
+
+10. DATA AND PRIVACY
+
+The Software does not collect personal data unless explicitly stated.
+Any data processing shall comply with applicable data protection laws.
+
+11. GOVERNING LAW
+
+This Agreement shall be governed by the laws of Brazil.
+
+12. ENTIRE AGREEMENT
+
+This Agreement constitutes the entire agreement between the parties.
+
+13. CONTACT
+
+Alexandre Pontes
+https://plugins.jetbrains.com/vendor/alepontes
